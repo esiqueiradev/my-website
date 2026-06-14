@@ -4,7 +4,7 @@ import {
   SiNodedotjs, SiReact, SiNestjs, SiNextdotjs, SiGraphql,
   SiExpress, SiVuedotjs, SiRubyonrails, SiAngular, SiSpringboot,
   SiPostgresql, SiMongodb,
-  SiDocker, SiGit,
+  SiDocker, SiGit, SiClaude, SiGithubcopilot,
 } from 'react-icons/si'
 import { FaJava, FaAws, FaDatabase } from 'react-icons/fa'
 
@@ -14,7 +14,7 @@ export interface Skill {
 }
 
 export interface Category {
-  key: 'languages' | 'frameworks' | 'databases' | 'cloud'
+  key: 'languages' | 'frameworks' | 'databases' | 'cloud' | 'ai'
   skills: Skill[]
 }
 
@@ -61,6 +61,13 @@ export const categories: Category[] = [
       { label: 'AWS', icon: FaAws },
       { label: 'Docker', icon: SiDocker },
       { label: 'Git', icon: SiGit },
+    ],
+  },
+  {
+    key: 'ai',
+    skills: [
+      { label: 'Claude Code', icon: SiClaude },
+      { label: 'GitHub Copilot', icon: SiGithubcopilot },
     ],
   },
 ]

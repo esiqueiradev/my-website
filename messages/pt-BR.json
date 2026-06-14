@@ -30,7 +30,8 @@
       "languages": "Linguagens",
       "frameworks": "Frameworks & Bibliotecas",
       "databases": "Banco de Dados",
-      "cloud": "Cloud & DevOps"
+      "cloud": "Cloud & DevOps",
+      "ai": "Ferramentas de IA"
     },
     "competencies": [
       "Arquitetura de Microsserviços",
