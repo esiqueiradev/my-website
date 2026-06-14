@@ -14,13 +14,13 @@ export interface Skill {
 }
 
 export interface Category {
-  label: string
+  key: 'languages' | 'frameworks' | 'databases' | 'cloud'
   skills: Skill[]
 }
 
 export const categories: Category[] = [
   {
-    label: 'Languages',
+    key: 'languages',
     skills: [
       { label: 'TypeScript', icon: SiTypescript },
       { label: 'JavaScript', icon: SiJavascript },
@@ -31,7 +31,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    label: 'Frameworks & Libraries',
+    key: 'frameworks',
     skills: [
       { label: 'Node.js', icon: SiNodedotjs },
       { label: 'React', icon: SiReact },
@@ -46,7 +46,7 @@ export const categories: Category[] = [
     ],
   },
   {
-    label: 'Databases',
+    key: 'databases',
     skills: [
       { label: 'PostgreSQL', icon: SiPostgresql },
       { label: 'MongoDB', icon: SiMongodb },
@@ -56,21 +56,11 @@ export const categories: Category[] = [
     ],
   },
   {
-    label: 'Cloud & DevOps',
+    key: 'cloud',
     skills: [
       { label: 'AWS', icon: FaAws },
       { label: 'Docker', icon: SiDocker },
       { label: 'Git', icon: SiGit },
     ],
   },
-]
-
-export const competencies: string[] = [
-  'Microservices Architecture',
-  'Event-Driven Architecture',
-  'CI/CD Pipelines',
-  'Cloud-Native Development',
-  'REST APIs',
-  'Code Review',
-  'Agile / Scrum',
 ]

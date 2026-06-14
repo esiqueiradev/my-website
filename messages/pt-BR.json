@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "title": "Eduardo Siqueira — Engenheiro de Software",
+    "description": "Site pessoal de Eduardo Siqueira, Desenvolvedor Full Stack."
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre Mim",
+    "skills": "Habilidades",
+    "experience": "Experiência",
+    "projects": "Projetos",
+    "contacts": "Contato",
+    "open": "Abrir menu",
+    "close": "Fechar menu",
+    "navigate": "Navegar"
+  },
+  "home": {
+    "subtitle": "Desenvolvedor Full Stack movido pela excelência."
+  },
+  "about": {
+    "title": "Sobre Mim",
+    "imageAlt": "Eduardo Siqueira",
+    "p1": "Sou Desenvolvedor Full Stack com mais de 5 anos de experiência construindo sistemas escaláveis em saúde, telecomunicações, seguros e automobilismo. Atuo em toda a stack — desde interfaces responsivas com React e Next.js até serviços de back-end robustos com Node.js, NestJS e Python.",
+    "p2": "Me preocupo profundamente com qualidade de código, confiabilidade e observabilidade. Invisto em CI/CD e testes automatizados, e me desenvolvo bem em equipes multifuncionais e colaborativas. Seja resolvendo um problema complexo de integração ou otimizando a performance de um sistema, busco entregar soluções limpas, seguras e duradouras."
+  },
+  "skills": {
+    "title": "Habilidades",
+    "competenciesLabel": "Competências",
+    "categories": {
+      "languages": "Linguagens",
+      "frameworks": "Frameworks & Bibliotecas",
+      "databases": "Banco de Dados",
+      "cloud": "Cloud & DevOps"
+    },
+    "competencies": [
+      "Arquitetura de Microsserviços",
+      "Sistemas Orientados a Eventos",
+      "Pipelines CI/CD",
+      "Desenvolvimento Cloud-Native",
+      "REST APIs",
+      "Revisão de Código",
+      "Agile / Scrum"
+    ]
+  },
+  "experience": {
+    "title": "Experiência",
+    "jobs": [
+      {
+        "title": "Desenvolvedor Full Stack (Contrato)",
+        "description": "Contribuí para o design e desenvolvimento de funcionalidades full stack em plataformas globais de e-commerce. Participei do design de sistemas back-end e decisões de arquitetura com equipes internacionais multifuncionais. Operei e mantive infraestrutura AWS, incluindo deploys, monitoramento e observabilidade em ambientes de produção para mercados automobilísticos globais."
+      },
+      {
+        "title": "Desenvolvedor Full Stack",
+        "description": "Participei do desenvolvimento de uma plataforma unificada de saúde, consolidando gestão de pacientes e predição de deterioração, com uma API compatível com FHIR. Projetei e implementei funcionalidades em arquiteturas de microsserviços e sistemas orientados a eventos. Integrei soluções cloud-native da AWS e construí pipelines de CI/CD para agilizar deploys e testes automatizados."
+      },
+      {
+        "title": "Desenvolvedor Full Stack (Contrato)",
+        "description": "Desenvolvi soluções full stack para otimizar a venda e gestão de planos de saúde. Projetei e implementei APIs RESTful para integração com sistemas de terceiros e parceiros externos. Contribuí para uma arquitetura de microsserviços modular em colaboração com equipes multifuncionais."
+      },
+      {
+        "title": "Desenvolvedor Full Stack",
+        "description": "Desenvolvi e mantive sistemas ERP internos para gestão de linhas de telecomunicações e uma plataforma de marketplace. Construí serviços de back-end garantindo sistemas confiáveis e escaláveis. Melhorei a performance dos sistemas de back-end, reduzindo latência e uso de recursos, e realizei revisões de código para manter padrões de qualidade."
+      },
+      {
+        "title": "Estagiário em Desenvolvimento Full Stack",
+        "description": "Desenvolvi novas funcionalidades e corrigi bugs em um back-end Java Spring Boot e front-end Angular para um sistema acadêmico web. Projetei, consultei e mantive um banco de dados relacional PostgreSQL. Realizei revisões de código e participei de cerimônias Agile/Scrum."
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projetos",
+    "items": [
+      {
+        "title": "Project Alpha",
+        "tag": "Aplicação Web",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec euismod nisl eget ultricies ultricies nunc."
+      },
+      {
+        "title": "Project Beta",
+        "tag": "Ferramenta CLI",
+        "description": "Phasellus euismod nisl eget ultricies ultricies. Nunc nisl ultricies nunc nec ultricies nisl nunc euismod."
+      },
+      {
+        "title": "Project Gamma",
+        "tag": "Mobile",
+        "description": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae auctor."
+      },
+      {
+        "title": "Project Delta",
+        "tag": "Biblioteca",
+        "description": "Curabitur aliquet quam id dui posuere blandit. Praesent sapien massa convallis a pellentesque nec."
+      }
+    ]
+  },
+  "contacts": {
+    "title": "Entre em Contato",
+    "email": "E-mail",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "copyright": "© {year} Eduardo Siqueira. Todos os direitos reservados."
+  }
+}

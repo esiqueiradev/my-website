@@ -1,18 +1,16 @@
 'use client'
 
 import { useState, useEffect } from 'react'
+import { useTranslations, useLocale } from 'next-intl'
+import { Link, usePathname } from '@/i18n/navigation'
 
-const sections = [
-  { id: 'home', label: 'Home' },
-  { id: 'about', label: 'About Me' },
-  { id: 'skills', label: 'Skills' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'projects', label: 'Projects' },
-  { id: 'contacts', label: 'Contacts' },
-]
+const sectionIds = ['home', 'about', 'skills', 'experience', 'projects', 'contacts'] as const
 
 export default function NavMenu() {
   const [open, setOpen] = useState(false)
+  const t = useTranslations('nav')
+  const locale = useLocale()
+  const pathname = usePathname()
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -22,11 +20,11 @@ export default function NavMenu() {
     return () => document.removeEventListener('keydown', onKey)
   }, [])
 
-return (
+  return (
     <>
       <button
         onClick={() => setOpen((v) => !v)}
-        aria-label={open ? 'Close menu' : 'Open menu'}
+        aria-label={open ? t('close') : t('open')}
         className="fixed right-6 top-6 z-50 flex h-10 w-10 flex-col items-center justify-center gap-[6px] rounded-full bg-foreground/10 backdrop-blur-sm transition-colors hover:bg-foreground/20"
       >
         <span
@@ -56,18 +54,36 @@ return (
         style={{ transform: open ? 'translateX(0)' : 'translateX(100%)' }}
       >
         <p className="mb-6 text-xs font-medium uppercase tracking-widest text-zinc-400">
-          Navigate
+          {t('navigate')}
         </p>
-        {sections.map((s) => (
+        {sectionIds.map((id) => (
           <a
-            key={s.id}
-            href={`#${s.id}`}
+            key={id}
+            href={`#${id}`}
             onClick={() => setOpen(false)}
             className="text-2xl font-semibold text-foreground transition-opacity hover:opacity-50 sm:text-3xl"
           >
-            {s.label}
+            {t(id)}
           </a>
         ))}
+
+        <div className="mt-8 flex gap-3 text-sm font-medium text-zinc-400">
+          <Link
+            href={pathname}
+            locale="en"
+            className={locale === 'en' ? 'text-foreground' : 'hover:text-foreground/70 transition-colors'}
+          >
+            EN
+          </Link>
+          <span>/</span>
+          <Link
+            href={pathname}
+            locale="pt-BR"
+            className={locale === 'pt-BR' ? 'text-foreground' : 'hover:text-foreground/70 transition-colors'}
+          >
+            PT
+          </Link>
+        </div>
       </nav>
     </>
   )
