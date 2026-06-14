@@ -41,12 +41,11 @@ export default function NavMenu() {
         />
       </button>
 
-      {open && (
-        <div
-          className="fixed inset-0 z-40 bg-black/20 backdrop-blur-sm"
-          onClick={() => setOpen(false)}
-        />
-      )}
+      <div
+        className="fixed inset-0 z-40 bg-black/20 backdrop-blur-sm transition-opacity duration-300 ease-in-out"
+        style={{ opacity: open ? 1 : 0, pointerEvents: open ? 'auto' : 'none' }}
+        onClick={() => setOpen(false)}
+      />
 
       <nav
         aria-hidden={!open}
@@ -71,6 +70,7 @@ export default function NavMenu() {
           <Link
             href={pathname}
             locale="en"
+            scroll={false}
             className={locale === 'en' ? 'text-foreground' : 'hover:text-foreground/70 transition-colors'}
           >
             EN
@@ -79,6 +79,7 @@ export default function NavMenu() {
           <Link
             href={pathname}
             locale="pt-BR"
+            scroll={false}
             className={locale === 'pt-BR' ? 'text-foreground' : 'hover:text-foreground/70 transition-colors'}
           >
             PT
