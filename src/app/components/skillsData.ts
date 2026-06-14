@@ -1,10 +1,12 @@
 import type { IconType } from 'react-icons'
 import {
-  SiC, SiJavascript, SiTypescript, SiPython, SiMysql, SiHtml5,
-  SiReact, SiNextdotjs, SiNodedotjs, SiExpress, SiSpringboot, SiExpo,
-  SiGithub, SiMongodb, SiN8N, SiPostman, SiGooglecloud, SiFirebase, SiFfmpeg,
+  SiTypescript, SiJavascript, SiPython, SiRuby, SiElixir,
+  SiNodedotjs, SiReact, SiNestjs, SiNextdotjs, SiGraphql,
+  SiExpress, SiVuedotjs, SiRubyonrails, SiAngular, SiSpringboot,
+  SiPostgresql, SiMongodb,
+  SiDocker, SiGit,
 } from 'react-icons/si'
-import { FaJava, FaAws, FaCss3Alt } from 'react-icons/fa'
+import { FaJava, FaAws, FaDatabase } from 'react-icons/fa'
 
 export interface Skill {
   label: string
@@ -20,47 +22,55 @@ export const categories: Category[] = [
   {
     label: 'Languages',
     skills: [
-      { label: 'C / C++', icon: SiC },
-      { label: 'Java', icon: FaJava },
-      { label: 'JavaScript', icon: SiJavascript },
       { label: 'TypeScript', icon: SiTypescript },
+      { label: 'JavaScript', icon: SiJavascript },
       { label: 'Python', icon: SiPython },
-      { label: 'SQL', icon: SiMysql },
-      { label: 'HTML5', icon: SiHtml5 },
-      { label: 'CSS3', icon: FaCss3Alt },
+      { label: 'Ruby', icon: SiRuby },
+      { label: 'Java', icon: FaJava },
+      { label: 'Elixir', icon: SiElixir },
     ],
   },
   {
     label: 'Frameworks & Libraries',
     skills: [
-      { label: 'React', icon: SiReact },
-      { label: 'Next.js', icon: SiNextdotjs },
       { label: 'Node.js', icon: SiNodedotjs },
+      { label: 'React', icon: SiReact },
+      { label: 'NestJS', icon: SiNestjs },
+      { label: 'Next.js', icon: SiNextdotjs },
+      { label: 'GraphQL', icon: SiGraphql },
       { label: 'Express', icon: SiExpress },
+      { label: 'Vue.js', icon: SiVuedotjs },
+      { label: 'Ruby on Rails', icon: SiRubyonrails },
       { label: 'Spring Boot', icon: SiSpringboot },
-      { label: 'React Native', icon: SiExpo },
+      { label: 'Angular', icon: SiAngular },
     ],
   },
   {
-    label: 'Tools & Platforms',
+    label: 'Databases',
     skills: [
-      { label: 'Git & GitHub', icon: SiGithub },
-      { label: 'AWS', icon: FaAws },
+      { label: 'PostgreSQL', icon: SiPostgresql },
       { label: 'MongoDB', icon: SiMongodb },
-      { label: 'n8n', icon: SiN8N },
-      { label: 'Postman', icon: SiPostman },
-      { label: 'Google Cloud', icon: SiGooglecloud },
-      { label: 'Firebase', icon: SiFirebase },
-      { label: 'FFmpeg', icon: SiFfmpeg },
+      { label: 'DynamoDB', icon: FaDatabase },
+      { label: 'Neo4J', icon: FaDatabase },
+      { label: 'SQL Server', icon: FaDatabase },
+    ],
+  },
+  {
+    label: 'Cloud & DevOps',
+    skills: [
+      { label: 'AWS', icon: FaAws },
+      { label: 'Docker', icon: SiDocker },
+      { label: 'Git', icon: SiGit },
     ],
   },
 ]
 
 export const competencies: string[] = [
-  'Presentations',
-  'Oratory',
-  'Team Leadership',
-  'Event Hosting',
-  'Agile Methodologies',
-  'Problem Solving',
+  'Microservices Architecture',
+  'Event-Driven Architecture',
+  'CI/CD Pipelines',
+  'Cloud-Native Development',
+  'REST APIs',
+  'Code Review',
+  'Agile / Scrum',
 ]

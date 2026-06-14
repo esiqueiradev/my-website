@@ -5,8 +5,7 @@ export default function HomeSection() {
         Eduardo Siqueira
       </h1>
       <p className="mt-6 max-w-xl text-lg leading-8 text-zinc-500 sm:text-xl md:text-2xl">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Quisque
-        vehicula justo at enim facilisis, vel fringilla risus sodales.
+        Full-Stack Developer driven by excellence
       </p>
     </div>
   )

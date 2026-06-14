@@ -1,3 +1,5 @@
+import Image from 'next/image'
+
 export default function AboutSection() {
   return (
     <div className="mx-auto max-w-5xl px-6 py-24 sm:py-32">
@@ -7,23 +9,32 @@ export default function AboutSection() {
       <div className="grid grid-cols-1 gap-12 md:grid-cols-2 md:items-center">
         <div className="space-y-6 text-zinc-500">
           <p className="text-base leading-8 sm:text-lg">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            euismod, nisl eget ultricies ultricies, nunc nisl ultricies nunc,
-            nec ultricies nisl nunc euismod nisl.
+            I&apos;m a Full Stack Developer with 5+ years of experience building
+            scalable systems across health tech, telecom, insurance, and
+            automotive domains. I work across the entire stack — from crafting
+            responsive UIs with <strong className="text-foreground">React</strong> and{" "}
+            <strong className="text-foreground">Next.js</strong> to designing robust
+            back-end services with{" "}
+            <strong className="text-foreground">Node.js, NestJS, and Python</strong>
           </p>
           <p className="text-base leading-8 sm:text-lg">
-            Phasellus euismod, nisl eget ultricies ultricies, nunc nisl
-            ultricies nunc, nec ultricies nisl nunc euismod nisl. Sed euismod
-            nisl eget ultricies ultricies.
-          </p>
-          <p className="text-base leading-8 sm:text-lg">
-            Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
-            posuere cubilia curae; Donec velit neque, auctor sit amet aliquam
-            vel, ullamcorper sit amet ligula.
+            I care deeply about code quality, reliability, and observability.
+            Invest in CI/CD and automated testing,
+            and thrive in collaborative cross-functional teams. Whether solving a
+            complex integration problem or optimizing system performance, I aim to
+            deliver solutions that are clean, secure, and built to last.
           </p>
         </div>
         <div className="flex justify-center md:justify-end">
-          <div className="h-64 w-64 rounded-2xl bg-zinc-200 dark:bg-zinc-800 sm:h-72 sm:w-72 md:h-80 md:w-80" />
+          <div className="relative h-64 w-64 overflow-hidden rounded-2xl sm:h-72 sm:w-72 md:h-80 md:w-80">
+            <Image
+              src="/personal picture.jpg"
+              alt="Eduardo Siqueira"
+              fill
+              className="object-cover"
+              sizes="(max-width: 640px) 256px, (max-width: 768px) 288px, 320px"
+            />
+          </div>
         </div>
       </div>
     </div>
